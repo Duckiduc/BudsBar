@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode build output (scripts build into ./build) and derived data
+build/
+DerivedData/
+*.xcarchive
+
+# Per-user Xcode state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Swift Package Manager
+.swiftpm/xcode/package.xcworkspace/
+.build/
+
+# Samsung APKs: copyrighted, keep out of the repo
+re/*.apk
+re/**/*.dex
+
+# Local signing settings (Apple team ID)
+Config/*.local.xcconfig
