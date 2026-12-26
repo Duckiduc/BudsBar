@@ -1,0 +1,8 @@
+// Signing settings live in Signing.local.xcconfig, which git ignores,
+// so your Apple team ID never ends up in the repo.
+//
+// To build on your Mac, create Config/Signing.local.xcconfig containing:
+//   DEVELOPMENT_TEAM = <your team ID>
+// (Find it in Xcode → Settings → Accounts, or leave it empty to sign locally.)
+
+#include? "Signing.local.xcconfig"
