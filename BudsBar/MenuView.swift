@@ -2,6 +2,7 @@ import SwiftUI
 
 struct MenuView: View {
     @Environment(BudsModel.self) private var model
+    @Environment(\.openWindow) private var openWindow
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -56,6 +57,10 @@ struct MenuView: View {
             ))
             HStack {
                 Button("Reconnect") { model.reconnect() }
+                Button("Debug…") {
+                    openWindow(id: "debug")
+                    NSApp.activate()
+                }
                 Spacer()
                 Button("Quit") { NSApp.terminate(nil) }
             }

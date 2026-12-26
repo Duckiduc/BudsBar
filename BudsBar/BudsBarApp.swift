@@ -11,5 +11,9 @@ struct BudsBarApp: App {
             Image(systemName: model.menuBarSymbol)
         }
         .menuBarExtraStyle(.window)
+
+        Window("BudsBar Debug", id: "debug") {
+            DebugView().environment(model)
+        }
     }
 }
